@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* background-color: rgb(25, 25, 25); */
+    background-color: #0d1117;
+    color: white;
+    font-family: arial;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    height: 100vh;
+    align-items: center;
+}
+
+div{
+    margin-left: 10px;
+    text-align: center;
+}
+
+h2{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h3{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.image-button{
+    height: 50px;
+}
+
+.move-button{
+    background-color: transparent;
+    /* border: 3px solid white; */
+    border: 3px solid #1e90ff;
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.result{
+    margin-top: 50px ;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.move-result{
+    margin-top: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.score{
+    margin-top: 50px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.reset-score-button{
+    /* background-color: white; */
+    background-color: #1e90ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px; 
+}
+
+.reset-score-button:hover{
+    background-color: rgb(50, 41, 185);
+    color: white;
+}
+
+footer{
+    margin-top: 25px;
+    font-size: 10px;
+}
+
+footer a{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 13px;
+    text-decoration: none;
+    color: #1e90ff;
+}
+
+footer a:hover{
+    color: rgb(73, 73, 233);
+    text-decoration: underline;
+}
